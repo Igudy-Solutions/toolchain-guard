@@ -294,7 +294,7 @@ function Overview({ results, idx }: { results: Results | null; idx: Index | null
         <Card className="lg:col-span-2">
           <h2 className="text-lg font-semibold text-slate-900">Why this matters</h2>
           <p className="mt-2 leading-relaxed text-slate-600">
-            Over 50 developers I know, junior and senior, have been caught by this same infection: at fintech companies, on other product
+            Many developers I know, junior and senior, have been caught by this same infection: at fintech companies, on other product
             teams and on a CRM platform. It rewrites commits and travels through merges, so it reappears in projects nobody is working on.
             Teams end up adding strict branch rules and rotating passwords, tokens, SSH and GPG keys again and again. Newer worms even wipe
             the developer's files.
