@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.DS_Store
+# private: real repository contents, malware text, client names
+/data/
+/reports/
+config/repos.json
+config/audit.json
+config/aliases.json
+# the seminar paper is submitted separately (similarity check), so its source stays private
+/paper/
+GUIDE.md
+*.docx
+*.pdf
+config/hidden.json

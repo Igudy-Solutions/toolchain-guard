@@ -1,0 +1,12 @@
+{
+ "root": "/path/to/your/projects",
+ "curated": [
+  [
+   "incident-org/backend",
+   "platform-a-backend"
+  ]
+ ],
+ "other": [
+  "my-other-project"
+ ]
+}

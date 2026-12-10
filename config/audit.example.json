@@ -1,0 +1,6 @@
+{
+ "malicious": {
+  "platform-a-frontend:9c7266113:tailwind.config.js": "why this change was confirmed malicious by inspection"
+ },
+ "benign": {}
+}
